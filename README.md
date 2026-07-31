@@ -6,7 +6,7 @@ This platform simulates real-world compliance workflows, introducing **AI-assist
 
 ---
 
-## Technical Stack & Architecture
+## Technical Stack & Architecture Design
 
 ```mermaid
 graph TD
